@@ -1,7 +1,7 @@
 # Student-Marks-Calculator
 # Simple Student Marks Calculator
 
-students = []
+students = [ ]
 
 while True:
     print("\n===== Student Marks Calculator =====")
